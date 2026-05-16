@@ -1,8 +1,5 @@
 import pickle
-
-class DeliveryModel:
-    def predict(self, distance, weight):
-        return 0.5 + (distance * 0.2) + (weight * 0.1)
+from app import DeliveryModel
 
 model = DeliveryModel()
 
